@@ -1115,7 +1115,7 @@
     /* 반기 요약 */
     function halfText(avgScore, best, low, label){
       var mood = avgScore >= 3.6 ? '흐름이 좋습니다' : (avgScore >= 2.9 ? '무난하게 지나갑니다' : '힘을 빼고 가야 합니다');
-      var t = label + '은 평균 ' + avgScore.toFixed(1) + '점(5점 기준)으로 ' + mood + '.';
+      var t = label + '는 평균 ' + avgScore.toFixed(1) + '점(5점 기준)으로 ' + mood + '.';
       if(best) t += ' ' + best + '에 힘이 실립니다.';
       if(low) t += ' ' + low + '은 일정을 여유 있게 잡으세요.';
       return t;
